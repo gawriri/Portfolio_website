@@ -1,6 +1,9 @@
 Gauri Shinde — Portfolio Website
 
-A modern personal portfolio website showcasing my work, projects, experience, and journey in **Generative AI, Data Science, and Software Development**.
+A modern personal portfolio website showcasing my work, projects, experience, and journey in Generative AI, Data Science, and Software Development.
+
+Website link :-
+https://gauri-shinde-portfolio.lovable.app
 
 About
 
